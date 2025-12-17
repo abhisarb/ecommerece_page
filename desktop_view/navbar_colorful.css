@@ -1,0 +1,346 @@
+
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+    background: linear-gradient(135deg,
+            #667eea 0%,
+            #764ba2 12%,
+            #f093fb 25%,
+            #4facfe 37%,
+            #00f2fe 50%,
+            #43e97b 62%,
+            #fa709a 75%,
+            #fee140 87%,
+            #667eea 100%);
+    background-size: 300% 300%;
+    animation: navbarGradient 12s ease infinite;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2),
+        0 0 60px rgba(102, 126, 234, 0.4),
+        inset 0 1px 0 rgba(255, 255, 255, 0.3);
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+@keyframes navbarGradient {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+.navbar::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: linear-gradient(45deg,
+            transparent 30%,
+            rgba(255, 255, 255, 0.3) 50%,
+            transparent 70%);
+    animation: navbarShimmer 8s linear infinite;
+    pointer-events: none;
+}
+
+@keyframes navbarShimmer {
+    0% {
+        transform: translateX(-100%) translateY(-100%) rotate(45deg);
+    }
+
+    100% {
+        transform: translateX(100%) translateY(100%) rotate(45deg);
+    }
+}
+
+.navbar::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-image:
+        radial-gradient(circle at 20% 50%, rgba(255, 255, 255, 0.3) 1px, transparent 1px),
+        radial-gradient(circle at 60% 70%, rgba(255, 255, 255, 0.2) 1px, transparent 1px),
+        radial-gradient(circle at 80% 30%, rgba(255, 255, 255, 0.25) 1px, transparent 1px);
+    background-size: 200px 200px, 150px 150px, 180px 180px;
+    animation: navbarParticles 20s linear infinite;
+    pointer-events: none;
+    opacity: 0.6;
+}
+
+@keyframes navbarParticles {
+    0% {
+        background-position: 0% 0%, 0% 0%, 0% 0%;
+    }
+
+    100% {
+        background-position: 200px 200px, -150px 150px, 180px -180px;
+    }
+}
+
+.navbar.scrolled {
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.3),
+        0 0 80px rgba(250, 112, 154, 0.5),
+        inset 0 1px 0 rgba(255, 255, 255, 0.4);
+}
+
+.nav-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1.5rem 1.5rem;
+    position: relative;
+    z-index: 2;
+}
+
+.logo h1 {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 1.5rem;
+    font-weight: 700;
+    background: linear-gradient(135deg,
+            #ffffff 0%,
+            #fee140 25%,
+            #fa709a 50%,
+            #ffffff 75%,
+            #fee140 100%);
+    background-size: 200% 200%;
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    letter-spacing: 3px;
+    animation: logoGradient 6s ease infinite;
+    text-shadow: 0 0 30px rgba(255, 255, 255, 0.5),
+        0 0 60px rgba(254, 225, 64, 0.3);
+    filter: drop-shadow(0 2px 8px rgba(0, 0, 0, 0.3));
+    position: relative;
+}
+
+@keyframes logoGradient {
+
+    0%,
+    100% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+}
+
+.logo h1::after {
+    content: 'LUXE';
+    position: absolute;
+    top: 0;
+    left: 0;
+    background: linear-gradient(135deg, #fee140, #fa709a, #ffffff);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    filter: blur(10px);
+    opacity: 0;
+    animation: logoGlow 3s ease-in-out infinite;
+    z-index: -1;
+}
+
+@keyframes logoGlow {
+
+    0%,
+    100% {
+        opacity: 0;
+    }
+
+    50% {
+        opacity: 0.8;
+    }
+}
+
+.nav-menu {
+    display: flex;
+    gap: 3rem;
+    align-items: center;
+}
+
+.nav-link {
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: #ffffff;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    position: relative;
+    padding: 0.5rem 1rem;
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.3),
+        0 0 20px rgba(255, 255, 255, 0.2);
+    transition: all 0.3s ease;
+}
+
+.nav-link::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 3px;
+    background: linear-gradient(90deg,
+            #fee140 0%,
+            #fa709a 25%,
+            #43e97b 50%,
+            #4facfe 75%,
+            #fee140 100%);
+    background-size: 200% 100%;
+    animation: underlineGradient 3s linear infinite;
+    transition: width 0.3s ease;
+    box-shadow: 0 0 10px currentColor;
+}
+
+@keyframes underlineGradient {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    100% {
+        background-position: 200% 50%;
+    }
+}
+
+.nav-link:hover {
+    transform: translateY(-2px) scale(1.05);
+    color: #fee140;
+    text-shadow: 0 0 20px rgba(254, 225, 64, 0.8),
+        0 0 40px rgba(250, 112, 154, 0.5),
+        0 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+.nav-link:hover::after {
+    width: 100%;
+}
+
+.nav-link::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 0;
+    height: 0;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(255, 255, 255, 0.4), transparent);
+    transform: translate(-50%, -50%);
+    transition: width 0.6s ease, height 0.6s ease;
+}
+
+.nav-link:active::before {
+    width: 200px;
+    height: 200px;
+}
+
+.nav-icons {
+    display: flex;
+    gap: 1.5rem;
+    align-items: center;
+}
+
+.icon-btn {
+    position: relative;
+    padding: 0.5rem;
+    color: #ffffff;
+    transition: all 0.3s ease;
+    filter: drop-shadow(0 2px 8px rgba(0, 0, 0, 0.3));
+}
+
+.icon-btn:hover {
+    color: #fee140;
+    transform: scale(1.2) rotate(10deg);
+    filter: drop-shadow(0 0 15px rgba(254, 225, 64, 0.8)) drop-shadow(0 0 30px rgba(250, 112, 154, 0.5));
+}
+
+.icon-btn::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(circle, rgba(254, 225, 64, 0.4), transparent);
+    border-radius: 50%;
+    transform: translate(-50%, -50%) scale(0);
+    transition: transform 0.4s ease;
+}
+
+.icon-btn:hover::before {
+    transform: translate(-50%, -50%) scale(2);
+}
+
+.cart-count {
+    position: absolute;
+    top: -5px;
+    right: -5px;
+    background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);
+    color: white;
+    font-size: 0.75rem;
+    font-weight: 700;
+    width: 20px;
+    height: 20px;
+    border-radius: 9999px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 0 15px rgba(250, 112, 154, 0.8),
+        0 0 30px rgba(254, 225, 64, 0.5),
+        inset 0 1px 0 rgba(255, 255, 255, 0.4);
+    animation: cartPulse 2s ease-in-out infinite;
+}
+
+@keyframes cartPulse {
+
+    0%,
+    100% {
+        transform: scale(1);
+        box-shadow: 0 0 15px rgba(250, 112, 154, 0.8),
+            0 0 30px rgba(254, 225, 64, 0.5);
+    }
+
+    50% {
+        transform: scale(1.15);
+        box-shadow: 0 0 25px rgba(250, 112, 154, 1),
+            0 0 50px rgba(254, 225, 64, 0.8);
+    }
+}
+
+.mobile-menu-toggle {
+    display: none;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.mobile-menu-toggle span {
+    width: 24px;
+    height: 3px;
+    background: linear-gradient(90deg, #ffffff, #fee140, #fa709a);
+    background-size: 200% 100%;
+    animation: menuBarGradient 3s linear infinite;
+    transition: all 0.3s ease;
+    box-shadow: 0 0 10px rgba(254, 225, 64, 0.5);
+}
+
+@keyframes menuBarGradient {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    100% {
+        background-position: 200% 50%;
+    }
+}

@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luxe Jewelry - Timeless Elegance & Modern Design</title>
+    <meta name="description"
+        content="Discover exquisite handcrafted jewelry. From elegant rings to stunning necklaces, find your perfect piece at Luxe Jewelry.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="navbar_colorful.css">
+</head>
+
+<body>
+    
+    <nav class="navbar" id="main-nav">
+        <div class="container nav-container">
+            <div class="logo">
+                <h1>LUXE</h1>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#shop" class="nav-link">Shop</a></li>
+                <li><a href="#collections" class="nav-link">Collections</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-icons">
+                <button class="icon-btn" id="search-btn" aria-label="Search">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <path d="m21 21-4.35-4.35"></path>
+                    </svg>
+                </button>
+                <button class="icon-btn" id="cart-btn" aria-label="Shopping Cart">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                        <line x1="3" y1="6" x2="21" y2="6"></line>
+                        <path d="M16 10a4 4 0 0 1-8 0"></path>
+                    </svg>
+                    <span class="cart-count">0</span>
+                </button>
+                <button class="mobile-menu-toggle" id="mobile-menu-toggle" aria-label="Toggle Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    
+    <section class="hero" id="home">
+        <div class="hero-background"
+            style="background: url('C:/Users/purus/.gemini/antigravity/brain/61601b56-a171-4ab6-bf97-94bc1ea556a6/hero_jewelry_banner_1765859458733.png') center/cover;">
+            <div class="hero-gradient"></div>
+        </div>
+        <div class="container hero-container">
+            <div class="hero-content">
+                <p class="hero-subtitle animate-fade-in">Timeless Elegance</p>
+                <h2 class="hero-title animate-fade-in-up">Discover the Charm<br>of Handcrafted Jewelry</h2>
+                <p class="hero-description animate-fade-in-up">Exquisite pieces that tell your unique story</p>
+                <button class="btn btn-primary hero-cta animate-fade-in-up" id="hero-cta">Shop Collection</button>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    
+    <section class="featured-products section-padding" id="shop">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Featured Collection</h2>
+                <p class="section-subtitle">Handpicked pieces for you</p>
+            </div>
+            <div class="product-grid">
+                <div class="product-card" data-product="1">
+                    <div class="product-image-wrapper">
+                        <div class="product-image"
+                            style="background: url('C:/Users/purus/.gemini/antigravity/brain/61601b56-a171-4ab6-bf97-94bc1ea556a6/diamond_ring_product_1765859474507.png') center/cover;">
+                            <div class="product-badge">New</div>
+                            <div class="product-overlay">
+                                <button class="btn btn-secondary quick-view" data-product-id="1">Quick View</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Eternal Sparkle Ring</h3>
+                        <p class="product-price">$1,299</p>
+                        <button class="btn btn-outline add-to-cart" data-product-id="1">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="product-card" data-product="2">
+                    <div class="product-image-wrapper">
+                        <div class="product-image"
+                            style="background: url('C:/Users/purus/.gemini/antigravity/brain/61601b56-a171-4ab6-bf97-94bc1ea556a6/gold_ring_product_1765859491377.png') center/cover;">
+                            <div class="product-overlay">
+                                <button class="btn btn-secondary quick-view" data-product-id="2">Quick View</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Golden Halo Ring</h3>
+                        <p class="product-price">$1,499</p>
+                        <button class="btn btn-outline add-to-cart" data-product-id="2">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="product-card" data-product="3">
+                    <div class="product-image-wrapper">
+                        <div class="product-image"
+                            style="background: url('C:/Users/purus/.gemini/antigravity/brain/61601b56-a171-4ab6-bf97-94bc1ea556a6/vintage_ring_product_1765859505564.png') center/cover;">
+                            <div class="product-badge sale">Sale</div>
+                            <div class="product-overlay">
+                                <button class="btn btn-secondary quick-view" data-product-id="3">Quick View</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Classic Diamond Ring</h3>
+                        <p class="product-price">$999 <span class="original-price">$1,299</span></p>
+                        <button class="btn btn-outline add-to-cart" data-product-id="3">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section class="trending-section section-padding">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Trending Styles</h2>
+            </div>
+            <div class="trending-grid">
+                <div class="trending-card large">
+                    <div class="trending-image"
+                        style="background: linear-gradient(135deg, rgba(26, 58, 58, 0.7), rgba(44, 79, 79, 0.5)), url('C:/Users/purus/.gemini/antigravity/brain/61601b56-a171-4ab6-bf97-94bc1ea556a6/trending_minimalist_jewelry_1765859593945.png'); background-size: cover; background-position: center;">
+                        <div class="trending-content">
+                            <h3>Minimalist Elegance</h3>
+                            <p>Discover our curated collection</p>
+                            <button class="btn btn-light">Explore Now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="trending-card">
+                    <div class="trending-image"
+                        style="background: linear-gradient(135deg, rgba(245, 241, 237, 0.3), rgba(232, 223, 213, 0.2)), url('C:/Users/purus/.gemini/antigravity/brain/61601b56-a171-4ab6-bf97-94bc1ea556a6/vintage_jewelry_collection_1765859612367.png'); background-size: cover; background-position: center;">
+                        <div class="trending-content">
+                            <h3>Vintage Charm</h3>
+                            <button class="btn btn-outline-dark">Shop Now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="trending-card">
+                    <div class="trending-image"
+                        style="background: linear-gradient(135deg, rgba(245, 241, 237, 0.3), rgba(232, 223, 213, 0.2)), url('C:/Users/purus/.gemini/antigravity/brain/61601b56-a171-4ab6-bf97-94bc1ea556a6/layered_necklace_product_1765859545001.png'); background-size: cover; background-position: center;">
+                        <div class="trending-content">
+                            <h3>Modern Luxe</h3>
+                            <button class="btn btn-outline-dark">Shop Now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section class="necklace-collection section-padding" id="collections">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Necklace Collection</h2>
+                <p class="section-subtitle">Wear your beauty with elegance</p>
+            </div>
+            <div class="product-grid grid-4">
+                <div class="product-card" data-product="4">
+                    <div class="product-image-wrapper">
+                        <div class="product-image"
+                            style="background: url('C:/Users/purus/.gemini/antigravity/brain/61601b56-a171-4ab6-bf97-94bc1ea556a6/delicate_necklace_product_1765859528830.png') center/cover;">
+                            <div class="product-overlay">
+                                <button class="btn btn-secondary quick-view" data-product-id="4">Quick View</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Delicate Chain Necklace</h3>
+                        <p class="product-price">$599</p>
+                        <button class="btn btn-outline add-to-cart" data-product-id="4">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="product-card" data-product="5">
+                    <div class="product-image-wrapper">
+                        <div class="product-image"
+                            style="background: url('C:/Users/purus/.gemini/antigravity/brain/61601b56-a171-4ab6-bf97-94bc1ea556a6/layered_necklace_product_1765859545001.png') center/cover;">
+                            <div class="product-badge">Popular</div>
+                            <div class="product-overlay">
+                                <button class="btn btn-secondary quick-view" data-product-id="5">Quick View</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Layered Gold Necklace</h3>
+                        <p class="product-price">$799</p>
+                        <button class="btn btn-outline add-to-cart" data-product-id="5">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="product-card" data-product="6">
+                    <div class="product-image-wrapper">
+                        <div class="product-image"
+                            style="background: url('C:/Users/purus/.gemini/antigravity/brain/61601b56-a171-4ab6-bf97-94bc1ea556a6/pearl_necklace_product_1765859562797.png') center/cover;">
+                            <div class="product-overlay">
+                                <button class="btn btn-secondary quick-view" data-product-id="6">Quick View</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Pearl Pendant Necklace</h3>
+                        <p class="product-price">$899</p>
+                        <button class="btn btn-outline add-to-cart" data-product-id="6">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="product-card" data-product="7">
+                    <div class="product-image-wrapper">
+                        <div class="product-image"
+                            style="background: url('C:/Users/purus/.gemini/antigravity/brain/61601b56-a171-4ab6-bf97-94bc1ea556a6/statement_choker_product_1765859577912.png') center/cover;">
+                            <div class="product-overlay">
+                                <button class="btn btn-secondary quick-view" data-product-id="7">Quick View</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Statement Choker</h3>
+                        <p class="product-price">$1,099</p>
+                        <button class="btn btn-outline add-to-cart" data-product-id="7">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section class="promo-banner">
+        <div class="container">
+            <div class="promo-content">
+                <h2 class="promo-title">Explore Our Collection</h2>
+                <p class="promo-subtitle">Find your perfect piece from our curated selection</p>
+                <button class="btn btn-primary promo-cta">Browse All</button>
+            </div>
+        </div>
+    </section>
+
+    
+    <section class="perfect-moment section-padding">
+        <div class="container">
+            <div class="moment-grid">
+                <div class="moment-content">
+                    <h2 class="moment-title">Find Your<br>Perfect Moment</h2>
+                    <p class="moment-description">Every piece tells a story. Discover jewelry that celebrates life's
+                        precious moments and creates memories that last forever.</p>
+                    <button class="btn btn-primary">Shop Now</button>
+                </div>
+                <div class="moment-image">
+                    <div class="image-placeholder"
+                        style="background: url('C:/Users/purus/.gemini/antigravity/brain/61601b56-a171-4ab6-bf97-94bc1ea556a6/perfect_moment_couple_1765859639346.png') center/cover;">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section class="trust-section section-padding">
+        <div class="container">
+            <div class="trust-grid">
+                <div class="trust-item">
+                    <div class="trust-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.5">
+                            <path
+                                d="M20 7h-4V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2H4a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2z">
+                            </path>
+                        </svg>
+                    </div>
+                    <h3>Free Shipping</h3>
+                    <p>On orders over $500</p>
+                </div>
+                <div class="trust-item">
+                    <div class="trust-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.5">
+                            <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                            <polyline points="9 22 9 12 15 12 15 22"></polyline>
+                        </svg>
+                    </div>
+                    <h3>Easy Returns</h3>
+                    <p>30-day return policy</p>
+                </div>
+                <div class="trust-item">
+                    <div class="trust-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.5">
+                            <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                            <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                        </svg>
+                    </div>
+                    <h3>Secure Payment</h3>
+                    <p>100% secure transactions</p>
+                </div>
+                <div class="trust-item">
+                    <div class="trust-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.5">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                        </svg>
+                    </div>
+                    <h3>Certified Quality</h3>
+                    <p>Authentic & certified</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3 class="footer-title">LUXE</h3>
+                    <p class="footer-description">Crafting timeless elegance since 1995. Your trusted destination for
+                        exquisite handcrafted jewelry.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="Facebook">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Instagram">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" fill="none" stroke="#1a3a3a"
+                                    stroke-width="2"></path>
+                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" stroke="#1a3a3a" stroke-width="2"></line>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Pinterest">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <path
+                                    d="M8 12c0-2.21 1.79-4 4-4s4 1.79 4 4c0 1.7-1.05 3.15-2.54 3.74-.21-.61-.4-1.54-.08-2.21.29-.61.94-2.61.94-2.61s-.24-.48-.24-1.19c0-1.11.65-1.94 1.45-1.94.68 0 1.01.51 1.01 1.13 0 .69-.44 1.72-.67 2.67-.19.8.4 1.45 1.18 1.45 1.42 0 2.51-1.5 2.51-3.66 0-1.91-1.37-3.25-3.33-3.25-2.27 0-3.6 1.7-3.6 3.46 0 .69.26 1.42.59 1.82.06.08.07.15.05.23l-.22.9c-.04.14-.12.17-.27.1-1-.47-1.63-1.93-1.63-3.11 0-2.53 1.84-4.85 5.3-4.85 2.78 0 4.94 1.98 4.94 4.63 0 2.76-1.74 4.98-4.15 4.98-.81 0-1.57-.42-1.83-.92l-.5 1.9c-.18.69-.67 1.56-1 2.09.75.23 1.55.36 2.38.36 4.42 0 8-3.58 8-8s-3.58-8-8-8-8 3.58-8 8c0 .8.12 1.58.34 2.32"
+                                    fill="none" stroke="#1a3a3a" stroke-width="0.5"></path>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-heading">Shop</h4>
+                    <ul class="footer-links">
+                        <li><a href="#rings">Rings</a></li>
+                        <li><a href="#necklaces">Necklaces</a></li>
+                        <li><a href="#bracelets">Bracelets</a></li>
+                        <li><a href="#earrings">Earrings</a></li>
+                        <li><a href="#collections">Collections</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-heading">About</h4>
+                    <ul class="footer-links">
+                        <li><a href="#our-story">Our Story</a></li>
+                        <li><a href="#craftsmanship">Craftsmanship</a></li>
+                        <li><a href="#sustainability">Sustainability</a></li>
+                        <li><a href="#press">Press</a></li>
+                        <li><a href="#careers">Careers</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-heading">Support</h4>
+                    <ul class="footer-links">
+                        <li><a href="#contact">Contact Us</a></li>
+                        <li><a href="#shipping">Shipping Info</a></li>
+                        <li><a href="#returns">Returns</a></li>
+                        <li><a href="#sizing">Sizing Guide</a></li>
+                        <li><a href="#faq">FAQ</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Luxe Jewelry. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="#privacy">Privacy Policy</a>
+                    <a href="#terms">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    
+    <div class="particles-container" id="particles"></div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

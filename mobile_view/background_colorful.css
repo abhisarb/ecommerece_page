@@ -1,0 +1,481 @@
+
+
+body {
+    background: linear-gradient(135deg,
+            #ffeef8 0%,
+            #ffe4f1 15%,
+            #ffd6e8 30%,
+            #f8d4d8 45%,
+            #e8c4c8 60%,
+            #d4a5a5 75%,
+            #c9a0a0 90%,
+            #b8a0a0 100%) !important;
+    background-size: 300% 300% !important;
+    background-attachment: fixed !important;
+    animation: roseGoldGradient 25s ease infinite !important;
+}
+
+@keyframes roseGoldGradient {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    25% {
+        background-position: 50% 100%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    75% {
+        background-position: 50% 0%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+body::before {
+    content: '' !important;
+    position: fixed !important;
+    top: 0 !important;
+    left: 0 !important;
+    width: 100% !important;
+    height: 100% !important;
+    pointer-events: none !important;
+    z-index: 0 !important;
+    background-image:
+        radial-gradient(circle at 15% 25%, rgba(255, 192, 203, 0.12) 0%, transparent 50%),
+        radial-gradient(circle at 85% 75%, rgba(218, 165, 165, 0.15) 0%, transparent 50%),
+        radial-gradient(circle at 45% 55%, rgba(255, 218, 224, 0.10) 0%, transparent 50%),
+        radial-gradient(circle at 75% 30%, rgba(201, 160, 160, 0.13) 0%, transparent 50%),
+        radial-gradient(circle at 25% 80%, rgba(255, 228, 241, 0.11) 0%, transparent 50%),
+        radial-gradient(circle at 60% 40%, rgba(212, 165, 165, 0.14) 0%, transparent 50%) !important;
+    animation: roseParticleFloat 30s ease-in-out infinite !important;
+}
+
+@keyframes roseParticleFloat {
+
+    0%,
+    100% {
+        transform: translateY(0) scale(1);
+        opacity: 1;
+    }
+
+    33% {
+        transform: translateY(-25px) scale(1.08);
+        opacity: 0.85;
+    }
+
+    66% {
+        transform: translateY(15px) scale(0.95);
+        opacity: 0.92;
+    }
+}
+
+body::after {
+    content: '' !important;
+    position: fixed !important;
+    top: -50% !important;
+    left: -50% !important;
+    width: 200% !important;
+    height: 200% !important;
+    pointer-events: none !important;
+    z-index: 0 !important;
+    background:
+        radial-gradient(ellipse at 35% 35%, rgba(255, 192, 203, 0.08) 0%, transparent 45%),
+        radial-gradient(ellipse at 65% 65%, rgba(218, 165, 165, 0.10) 0%, transparent 45%),
+        radial-gradient(ellipse at 50% 75%, rgba(255, 218, 224, 0.07) 0%, transparent 45%) !important;
+    animation: roseGlow 35s ease-in-out infinite !important;
+}
+
+@keyframes roseGlow {
+
+    0%,
+    100% {
+        transform: rotate(0deg) scale(1);
+        opacity: 0.7;
+    }
+
+    33% {
+        transform: rotate(120deg) scale(1.15);
+        opacity: 0.85;
+    }
+
+    66% {
+        transform: rotate(240deg) scale(0.92);
+        opacity: 0.75;
+    }
+}
+
+.product-image-wrapper {
+    background: linear-gradient(135deg,
+            #ffd6e8 0%,
+            #f8d4d8 25%,
+            #e8c4c8 50%,
+            #d4a5a5 75%,
+            #c9a0a0 100%) !important;
+    background-size: 200% 200% !important;
+    animation: roseProductGradient 18s ease infinite !important;
+}
+
+@keyframes roseProductGradient {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+.product-card::after {
+    background: linear-gradient(45deg,
+            #ffb6c1,
+            #ffc0cb,
+            #daa5a5,
+            #c9a0a0,
+            #b8a0a0,
+            #ffb6c1) !important;
+    background-size: 300% 300% !important;
+    animation: roseGlowRotate 10s linear infinite !important;
+    filter: blur(12px) !important;
+}
+
+@keyframes roseGlowRotate {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+.hero-content {
+    background: linear-gradient(to top,
+            rgba(255, 192, 203, 0.65),
+            rgba(218, 165, 165, 0.45),
+            transparent) !important;
+}
+
+.promo-banner {
+    position: relative;
+    overflow: hidden;
+}
+
+.promo-banner::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: linear-gradient(45deg,
+            transparent 30%,
+            rgba(255, 192, 203, 0.25) 45%,
+            rgba(255, 218, 224, 0.35) 50%,
+            rgba(218, 165, 165, 0.25) 55%,
+            transparent 70%);
+    animation: roseShimmer 12s linear infinite;
+    pointer-events: none;
+    z-index: 1;
+}
+
+@keyframes roseShimmer {
+    0% {
+        transform: translateX(-100%) translateY(-100%) rotate(45deg);
+    }
+
+    100% {
+        transform: translateX(100%) translateY(100%) rotate(45deg);
+    }
+}
+
+.container,
+.product-section,
+.hero,
+.promo-banner,
+.styles-section,
+.perfect-moment,
+.trust-section,
+.footer {
+    position: relative;
+    z-index: 1;
+}
+
+.section-header h2,
+.section-title,
+.promo-title,
+.moment-title {
+    text-shadow: 0 0 25px rgba(255, 192, 203, 0.4),
+        0 0 45px rgba(218, 165, 165, 0.25);
+    animation: roseTitleGlow 4s ease-in-out infinite;
+}
+
+@keyframes roseTitleGlow {
+
+    0%,
+    100% {
+        text-shadow: 0 0 25px rgba(255, 192, 203, 0.4),
+            0 0 45px rgba(218, 165, 165, 0.25);
+    }
+
+    50% {
+        text-shadow: 0 0 35px rgba(255, 192, 203, 0.6),
+            0 0 65px rgba(218, 165, 165, 0.4);
+    }
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, #ffb6c1 0%, #daa5a5 50%, #c9a0a0 100%) !important;
+    box-shadow: 0 4px 15px rgba(255, 182, 193, 0.45),
+        0 0 30px rgba(218, 165, 165, 0.35) !important;
+    animation: roseButtonPulse 3s ease-in-out infinite !important;
+}
+
+@keyframes roseButtonPulse {
+
+    0%,
+    100% {
+        box-shadow: 0 4px 15px rgba(255, 182, 193, 0.45),
+            0 0 30px rgba(218, 165, 165, 0.35);
+        transform: scale(1);
+    }
+
+    50% {
+        box-shadow: 0 6px 25px rgba(255, 182, 193, 0.65),
+            0 0 50px rgba(218, 165, 165, 0.5);
+        transform: scale(1.02);
+    }
+}
+
+.btn-outline {
+    border-color: #daa5a5 !important;
+    color: #c9a0a0 !important;
+    position: relative;
+    overflow: hidden;
+}
+
+.btn-outline::after {
+    background: linear-gradient(135deg, #ffb6c1 0%, #daa5a5 50%, #c9a0a0 100%) !important;
+}
+
+.badge-new {
+    background: linear-gradient(135deg, #ffb6c1 0%, #daa5a5 100%) !important;
+    box-shadow: 0 0 15px rgba(255, 182, 193, 0.6) !important;
+}
+
+.badge-popular {
+    background: linear-gradient(135deg, #ffc0cb 0%, #ffb6c1 100%) !important;
+    box-shadow: 0 0 15px rgba(255, 192, 203, 0.6) !important;
+}
+
+.badge-sale {
+    background: linear-gradient(135deg, #ff69b4 0%, #ff1493 100%) !important;
+    box-shadow: 0 0 15px rgba(255, 105, 180, 0.6) !important;
+}
+
+.footer {
+    background: linear-gradient(135deg,
+            rgba(255, 228, 241, 0.08) 0%,
+            rgba(255, 214, 232, 0.10) 50%,
+            rgba(218, 165, 165, 0.08) 100%);
+    backdrop-filter: blur(10px);
+}
+
+.trust-icon {
+    color: #daa5a5;
+    filter: drop-shadow(0 0 12px rgba(255, 182, 193, 0.5));
+    animation: roseIconFloat 4s ease-in-out infinite;
+}
+
+@keyframes roseIconFloat {
+
+    0%,
+    100% {
+        transform: translateY(0);
+        filter: drop-shadow(0 0 12px rgba(255, 182, 193, 0.5));
+    }
+
+    50% {
+        transform: translateY(-6px);
+        filter: drop-shadow(0 0 22px rgba(218, 165, 165, 0.7));
+    }
+}
+
+.style-card {
+    position: relative;
+    overflow: hidden;
+}
+
+.style-card::before {
+    content: '';
+    position: absolute;
+    top: -2px;
+    left: -2px;
+    right: -2px;
+    bottom: -2px;
+    background: linear-gradient(45deg,
+            #ffb6c1,
+            #ffc0cb,
+            #daa5a5,
+            #c9a0a0,
+            #ffb6c1);
+    background-size: 300% 300%;
+    animation: roseBorderGlow 10s linear infinite;
+    opacity: 0;
+    z-index: -1;
+    border-radius: 12px;
+    filter: blur(10px);
+    transition: opacity 0.3s ease;
+}
+
+.style-card:active::before {
+    opacity: 0.65;
+}
+
+@keyframes roseBorderGlow {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+.mobile-menu::before {
+    background: linear-gradient(135deg,
+            rgba(255, 192, 203, 0.35),
+            rgba(255, 218, 224, 0.30),
+            rgba(218, 165, 165, 0.35)) !important;
+    backdrop-filter: blur(12px) !important;
+}
+
+.mobile-menu-content {
+    background: linear-gradient(135deg,
+            rgba(255, 255, 255, 0.96),
+            rgba(255, 250, 252, 0.96)) !important;
+    backdrop-filter: blur(20px) !important;
+    box-shadow: 0 0 40px rgba(255, 182, 193, 0.35) !important;
+}
+
+.mobile-nav a {
+    position: relative;
+    transition: all 0.3s ease;
+}
+
+.mobile-nav a::before {
+    content: '';
+    position: absolute;
+    left: -16px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 4px;
+    height: 0;
+    background: linear-gradient(180deg, #ffb6c1, #ffc0cb, #daa5a5);
+    transition: height 0.3s ease;
+    border-radius: 2px;
+}
+
+.mobile-nav a:active::before {
+    height: 100%;
+}
+
+.mobile-nav a:active {
+    color: #daa5a5 !important;
+    transform: translateX(8px);
+}
+
+.hero,
+.product-section,
+.promo-banner {
+    position: relative;
+}
+
+.hero::before,
+.product-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    pointer-events: none;
+    z-index: 1;
+    background-image:
+        radial-gradient(circle at 20% 30%, rgba(255, 255, 255, 0.5) 0%, transparent 1.5%),
+        radial-gradient(circle at 80% 70%, rgba(255, 255, 255, 0.4) 0%, transparent 1.5%),
+        radial-gradient(circle at 40% 60%, rgba(255, 255, 255, 0.6) 0%, transparent 1%),
+        radial-gradient(circle at 70% 40%, rgba(255, 255, 255, 0.5) 0%, transparent 1.5%),
+        radial-gradient(circle at 30% 80%, rgba(255, 255, 255, 0.4) 0%, transparent 1.5%),
+        radial-gradient(circle at 90% 20%, rgba(255, 255, 255, 0.5) 0%, transparent 1%);
+    animation: roseSparkle 6s ease-in-out infinite;
+}
+
+@keyframes roseSparkle {
+
+    0%,
+    100% {
+        opacity: 0.4;
+    }
+
+    50% {
+        opacity: 0.9;
+    }
+}
+
+.cart-count {
+    background: linear-gradient(135deg, #ff69b4 0%, #ff1493 100%) !important;
+    box-shadow: 0 0 15px rgba(255, 105, 180, 0.6) !important;
+}
+
+.quick-view-btn {
+    background: linear-gradient(135deg, rgba(255, 182, 193, 0.95), rgba(218, 165, 165, 0.95)) !important;
+    color: #fff !important;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 4px 12px rgba(255, 182, 193, 0.4);
+}
+
+.product-card {
+    background: linear-gradient(135deg,
+            rgba(255, 255, 255, 0.98),
+            rgba(255, 250, 252, 0.98)) !important;
+}
+
+.view-all {
+    color: #daa5a5 !important;
+    text-shadow: 0 0 10px rgba(218, 165, 165, 0.3);
+}
+
+.view-all:active {
+    color: #c9a0a0 !important;
+}
+
+.product-name {
+    color: #8b6969 !important;
+}
+
+.product-price {
+    color: #c9a0a0 !important;
+    text-shadow: 0 0 8px rgba(201, 160, 160, 0.2);
+}
+
+.section-header h2 {
+    color: #8b6969 !important;
+}
